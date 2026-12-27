@@ -1,0 +1,1 @@
+{"name": "Taalpad", "short_name": "Taalpad", "start_url": "./", "display": "standalone", "background_color": "#3346d3", "theme_color": "#3346d3", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
